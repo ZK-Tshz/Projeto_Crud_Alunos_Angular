@@ -1,0 +1,76 @@
+<app-menu></app-menu>
+
+<div class="container mt-4 vh-100">
+    <div class="row justify-content-center align-itens-center">
+        <div class="col-4 card p-3 shadow-lg border-0">
+        <!--<div class="col-4 card border-0 shadow-lg p-3 mb-5 bg-body-tertiary rounded">-->
+            <h3>Cadastro de Alunos</h3>
+
+            <form #cadastro_aluno="ngForm">
+                <div class="mb-3">
+                    <label for="ra" class="form-label">Registro Academico</label>
+                    <input 
+                        type="text" 
+                        class="form-control bg-light" 
+                        [(ngModel)]="aluno.ra" 
+                        name="ra"
+                        placeholder="10192">
+                </div>
+
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input 
+                        type="text" 
+                        class="form-control bg-light" 
+                        [(ngModel)]="aluno.nome" 
+                        name="nome" 
+                        placeholder="Murilo Baptista de Oliveira">
+                </div>
+
+                <div class="mb-3">
+                    <label for="turma" class="form-label">Turma</label>
+                    <input 
+                        type="text" 
+                        class="form-control bg-light" 
+                        [(ngModel)]="aluno.turma" 
+                        name="turma" 
+                        placeholder="LPW">
+                </div>
+
+                <div class="mb-3">
+                    <label for="sala" class="form-label">Sala</label>
+                    <input 
+                        type="text" 
+                        class="form-control bg-light" 
+                        [(ngModel)]="aluno.sala" 
+                        name="sala" 
+                        placeholder="3ºC">
+                </div>
+
+                <div class="mb-3">
+                    <label for="periodo" class="form-label">Período</label>
+                    <input 
+                        type="text" 
+                        class="form-control bg-light" 
+                        [(ngModel)]="aluno.periodo" 
+                        name="periodo"
+                        placeholder="Noturno">
+                </div>
+
+                <div>
+                    <button type="button" class="btn btn-primary" (click)="salvar()">Salvar</button>
+                </div>
+
+                
+            </form>
+        </div>
+    </div>
+    <div class="row justify-content-center align-itens-center">
+        <div class="col-4 text-center mt-4 card p-3 border-0 shadow">
+            <h4>Murilo Baptista de Oliveira</h4>
+            <h4>nº 21</h4>
+        </div>
+    </div>
+</div>
+
+        
